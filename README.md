@@ -1,17 +1,17 @@
 # Free Chess Printables Kit
 
-A fan-made, ad-free, offline-first kit of printable chess references for beginners: opening references, tactic sheets, a game log, and a rating tracker. Print the HTML sheets and keep them beside a real board — no account, no screen, no internet, no ads, and no personal data collected.
+A friendly, ad-free, printable kit of chess references for beginners: opening references, tactic sheets, a game log, and a rating tracker. Print the sheets and keep them beside a real board — no account, no screen, no internet, no ads, and no personal data collected.
 
-Credit Asdale Dynamics, LLC.
+Made by Asdale Dynamics, LLC. Fan-made, no commercial chess assets.
 
 ## What is inside
 
 | File | What it is |
 |------|------------|
 | `print/openings.html` | Opening references: Italian Game, Ruy Lopez, Queen's Gambit, London System, and common Black defenses |
-| `print/tactics.html` | Tactic sheets: fork, pin, skewer, discovered attack, deflection, decoy, back-rank mates |
+| `print/tactics.html` | Tactic sheets: fork, pin, skewer, discovered attack, deflection, decoy, back-rank mates — with small board diagrams |
 | `print/gamelog.html` | Printable game log: one row per game with date, opening, result, rating, and notes |
-| `print/rating.html` | Rating tracker: simple rating system you can keep on paper |
+| `print/rating.html` | Rating tracker: a simple rating system you can keep on paper |
 | `docs/openings-guide.md` | Beginner guide to the openings (3000+ words) |
 | `docs/tactics-guide.md` | Beginner guide to the tactics (3000+ words) |
 | `docs/rating-tracker-guide.md` | Beginner guide to logging and rating (3000+ words) |
@@ -21,7 +21,7 @@ Credit Asdale Dynamics, LLC.
 
 ## Usage
 
-Open any sheet in your browser and print it. No build step is required.
+No build step is required. Just open a sheet in your browser and print it.
 
 ```bash
 # Open the opening references sheet in your default browser
@@ -42,11 +42,20 @@ npm test
 node --test
 ```
 
-Each sheet is self-contained HTML with embedded print CSS (`@media print`), so it prints cleanly offline. The Markdown guides in `docs/` are the companions to read before your first game.
+Each sheet is self-contained HTML with embedded print CSS, so it prints cleanly offline. The four sheets link to one another, so you can move between openings, tactics, the game log, and the rating tracker. The Markdown guides in `docs/` are the companions to read before your first game.
 
 ## Who this is for
 
-Beginner and intermediate chess learners — kids, adults, parents teaching kids, and club players — who want paper references beside a physical board instead of another app. Today they print random ad-cluttered web pages or rely on memory. This kit gives them one consistent, ad-free, offline-first set of pages.
+This kit is for beginner and intermediate chess learners — kids, adults, parents teaching kids, and club players — who want paper references beside a physical board instead of another app.
+
+Today, many learners print random ad-cluttered web pages or rely on memory. That is frustrating mid-game: a cluttered printout wastes ink and distracts, and memory fails under pressure. This kit gives you one consistent, ad-free, offline-first set of pages. Print them once, keep them by your board, and use them for as many games as you like.
+
+## How to use the kit
+
+1. **Print the opening references sheet** and pick one opening as White and one as Black. Play them for twenty games each before switching.
+2. **Print the tactic sheets** and keep them nearby. Before each move, ask what checks, forks, pins, and skewers are on the board.
+3. **Print the game log** and fill in one row right after each serious game while the result is fresh.
+4. **Print the rating tracker** and update your rating after each game. Review at month's end to see your trend.
 
 ## Style
 

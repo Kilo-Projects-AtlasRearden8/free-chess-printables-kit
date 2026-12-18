@@ -122,6 +122,17 @@ describe("chess printables kit", () => {
         }
       }
     });
+
+    it("HTML cross-links between sheets resolve to existing files", () => {
+      const sheets = ["print/openings.html", "print/tactics.html", "print/gamelog.html", "print/rating.html"];
+      for (const html of sheets) {
+        const text = read(html);
+        const links = text.match(/print\/[a-z0-9-]+\.html/g) || [];
+        for (const link of links) {
+          assert.ok(exists(link), `${html} links to missing sheet: ${link}`);
+        }
+      }
+    });
   });
 
   describe("no placeholder content anywhere", () => {

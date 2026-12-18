@@ -25,14 +25,20 @@
   .motif { break-inside: avoid; page-break-inside: avoid; border: 0.6pt solid var(--line); padding: 7pt 9pt; margin-bottom: 8pt; background: #faf8f5; }
   .motif h3 { margin-top: 0; border-bottom: 0.5pt solid var(--line); padding-bottom: 3pt; }
   .motif .example { font-family: "Courier New", Courier, monospace; font-size: 9pt; background: #fff; padding: 3pt 6pt; border: 0.5pt solid var(--line); display: inline-block; }
+  .board { font-family: "Courier New", Courier, monospace; font-size: 9pt; line-height: 1.5; background: #fff; border: 0.5pt solid var(--line); padding: 5pt 7pt; display: inline-block; margin: 4pt 0; white-space: pre; }
+  .board-rank { color: var(--muted); }
   .two-col { column-count: 2; column-gap: 18pt; }
   .note { font-size: 8.5pt; color: var(--muted); background: #f4efe6; border-left: 2.5pt solid var(--accent); padding: 5pt 8pt; margin: 8pt 0; }
+  .kit-nav { font-size: 8.5pt; color: var(--muted); border-top: 0.6pt solid var(--line); padding-top: 6pt; margin-top: 10pt; }
+  .kit-nav a { color: var(--accent); text-decoration: none; }
+  .kit-nav a:hover { text-decoration: underline; }
   .credit { margin-top: 16pt; border-top: 0.6pt solid var(--line); padding-top: 6pt; font-size: 8pt; color: var(--muted); text-align: center; }
   .print-hint { font-size: 8pt; color: var(--muted); text-align: center; margin-top: 4pt; }
   @media print {
     body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .page { width: 100%; min-height: auto; padding: 14mm 12mm; margin: 0; box-shadow: none; }
     header { border-bottom-color: var(--accent) !important; }
+    .kit-nav { display: none; }
   }
   @screen {
     .page { border: 0.6pt solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,0.08); max-width: 210mm; margin: 24px auto; background: #fffbf5; }
@@ -45,6 +51,8 @@
 <h1>Chess Tactic Sheets</h1>
 <p class="sub">Printable tactical reference &bull; Beginner-friendly &bull; Fan-made, no game assets &bull; Credit Asdale Dynamics, LLC</p>
 </header>
+
+<p class="kit-nav"><strong>In this kit:</strong> <a href="openings.html">Opening references</a> &bull; <a href="gamelog.html">Game log</a> &bull; <a href="rating.html">Rating tracker</a></p>
 
 <h2>Before every move, ask</h2>
 <ul class="two-col">
@@ -60,7 +68,16 @@
 <div class="motif avoid-break">
 <h3>Fork</h3>
 <p><strong>Idea:</strong> One piece attacks two enemy pieces at once. The opponent saves one; you win the other.</p>
-<p class="example">Ne5 forks Ke8 and Ra8 &mdash; Black moves the king, White wins the rook.</p>
+<p class="board">8 ♚ · · · · · ♜ ·
+7 · · ♘ · · · · ·
+6 · · · · · · · ·
+5 · · · · · · · ·
+4 · · · · · · · ·
+3 · · · · · · · ·
+2 · · · · · · · ·
+1 · · · · · · · ·
+   a b c d e f g h</p>
+<p class="example">Nc7+ forks Ke8 and Ra8 &mdash; Black moves the king, White wins the rook.</p>
 <p><strong>Best forking piece:</strong> the knight. <strong>Prime squares:</strong> f5, f4, e5, e4, d5, d4, c5, c4.</p>
 </div>
 
@@ -68,6 +85,15 @@
 <div class="motif avoid-break">
 <h3>Pin</h3>
 <p><strong>Idea:</strong> Attack a piece that cannot move because a more valuable piece sits behind it.</p>
+<p class="board">8 ♚ · · · · · · ·
+7 · · · · · · · ·
+6 · · · · ♞ · · ·
+5 · · · · · · ♗ ·
+4 · · · · · · · ·
+3 · · · · · · · ·
+2 · · · · · · · ·
+1 · · · · · · · ·
+   a b c d e f g h</p>
 <p class="example">Bishop on g5 pins the knight on f6 to the king on g8 &mdash; the knight cannot move.</p>
 <p><strong>Absolute pin:</strong> pinned to the king; cannot move at all. <strong>Relative pin:</strong> pinned to the queen; could move but loses material.</p>
 </div>
@@ -76,7 +102,16 @@
 <div class="motif avoid-break">
 <h3>Skewer</h3>
 <p><strong>Idea:</strong> Attack a valuable piece that must move, exposing a weaker piece behind it.</p>
-<p class="example">Re8+ checks the king on e8; the king moves and the rook behind it falls.</p>
+<p class="board">8 · · · · ♜ · · ·
+7 · · · · · · · ·
+6 · · · · · · · ·
+5 · · · · · · · ·
+4 · · · · ♛ · · ·
+3 · · · · · · · ·
+2 · · · · · · · ·
+1 · · · · ♖ · · ·
+   a b c d e f g h</p>
+<p class="example">The rook on e1 skewers the queen on e4 &mdash; the queen must move, then the rook on e8 falls.</p>
 <p><strong>Delivered by:</strong> rooks, bishops, queens along ranks, files, diagonals.</p>
 </div>
 
@@ -84,7 +119,16 @@
 <div class="motif avoid-break">
 <h3>Discovered attack</h3>
 <p><strong>Idea:</strong> Move one piece out of the way, revealing an attack by a piece behind it.</p>
-<p class="example">A knight moves off the e-file, revealing a rook&rsquo;s attack on the king &mdash; discovered check.</p>
+<p class="board">8 ♚ · · · · · · ·
+7 · · · · · · · ·
+6 · · · · · · · ·
+5 · · · · · · · ·
+4 · · · · · · · ·
+3 · · · ♘ · · · ·
+2 · · · · · · · ·
+1 · · · · ♖ · · ·
+   a b c d e f g h</p>
+<p class="example">The knight on e3 moves off the e-file, revealing the rook&rsquo;s check on the king &mdash; discovered check.</p>
 <p><strong>Tip:</strong> Before moving any piece, ask what it was blocking.</p>
 </div>
 
@@ -92,7 +136,7 @@
 <div class="motif avoid-break">
 <h3>Deflection</h3>
 <p><strong>Idea:</strong> Force an enemy defender away from the square or piece it guards.</p>
-<p class="example">Rxe8+! If Black recaptures, the rook leaves e8 and the knight on e4 becomes undefended.</p>
+<p class="example">Rxe8+! The rook on e8 was defending the knight on e4; if Black recaptures, the knight becomes undefended.</p>
 <p><strong>Often involves a sacrifice:</strong> you offer a piece the opponent cannot afford to take.</p>
 </div>
 
@@ -100,7 +144,7 @@
 <div class="motif avoid-break">
 <h3>Decoy</h3>
 <p><strong>Idea:</strong> Lure an enemy piece onto a bad square with a capture or check.</p>
-<p class="example">A &ldquo;free&rdquo; pawn on b5 tempts the bishop, which lands where a fork can trap it.</p>
+<p class="example">A &ldquo;free&rdquo; pawn tempts a piece onto a square where a fork or trap waits.</p>
 <p><strong>Tip:</strong> Before capturing an undefended piece, ask what square it lands on.</p>
 </div>
 
