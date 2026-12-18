@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chess Rating Tracker — Printable Sheet</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1a1a1a; --muted: #555; --line: #ccc; --accent: #6b4f2e; --paper: #fff; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, "Times New Roman", serif; color: var(--ink); margin: 0; padding: 0; font-size: 10pt; line-height: 1.45; background: var(--paper); }
+  .page { width: 210mm; min-height: 297mm; padding: 16mm 14mm; margin: 0 auto; background: var(--paper); }
+  header { border-bottom: 2.5pt solid var(--accent); padding-bottom: 6pt; margin-bottom: 12pt; }
+  header h1 { font-size: 17pt; margin: 0 0 2pt 0; letter-spacing: 0.5px; }
+  header p.sub { font-size: 9pt; color: var(--muted); margin: 0; }
+  h2 { font-size: 11pt; margin: 12pt 0 5pt 0; color: var(--accent); border-bottom: 0.6pt solid var(--line); padding-bottom: 2pt; }
+  p { margin: 0 0 7pt 0; text-align: justify; }
+  ul { margin: 2pt 0 8pt 0; padding-left: 16pt; }
+  li { margin-bottom: 3pt; text-align: justify; }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt 0; font-size: 9pt; }
+  th, td { border: 0.6pt solid var(--line); padding: 5pt 6pt; vertical-align: top; text-align: left; height: 28pt; }
+  th { background: #f4efe6; color: var(--accent); font-size: 8.5pt; height: 24pt; }
+  tr:nth-child(even) td { background: #faf8f5; }
+  .empty-row td { height: 26pt; }
+  .note { font-size: 8.5pt; color: var(--muted); background: #f4efe6; border-left: 2.5pt solid var(--accent); padding: 5pt 8pt; margin: 8pt 0; }
+  .credit { margin-top: 16pt; border-top: 0.6pt solid var(--line); padding-top: 6pt; font-size: 8pt; color: var(--muted); text-align: center; }
+  .print-hint { font-size: 8pt; color: var(--muted); text-align: center; margin-top: 4pt; }
+  @media print {
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { width: 100%; min-height: auto; padding: 13mm 11mm; margin: 0; box-shadow: none; }
+    header { border-bottom-color: var(--accent) !important; }
+    tr { page-break-inside: avoid; }
+  }
+  @screen {
+    .page { border: 0.6pt solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,0.08); max-width: 210mm; margin: 24px auto; background: #fffbf5; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<h1>Chess Rating Tracker</h1>
+<p class="sub">One row per game &bull; Personal progress tracker &bull; Fan-made, no game assets &bull; Credit Asdale Dynamics, LLC</p>
+</header>
+
+<h2>How to use</h2>
+<p>Start at 800 if you have no official rating. After each game, adjust both players&rsquo; ratings using the table below. Fill in one row right after each game. Review once a month: wins, losses, draws, best openings, White vs. Black scores.</p>
+<ul>
+<li>Same rating (within 50): winner +20, loser -20.</li>
+<li>Winner 51&ndash;150 higher: winner +15, loser -15.</li>
+<li>Winner 151&ndash;300 higher: winner +10, loser -10.</li>
+<li>Winner more than 300 higher: winner +5, loser -5.</li>
+<li>Draw: no change within 100 points; otherwise the lower-rated player gains a small amount.</li>
+</ul>
+<p><strong>Example:</strong> Alice (1000) beats Bob (900). Alice +15 to 1015; Bob -15 to 885. If Bob (900) beats Alice (1000), Bob +20 to 920; Alice -20 to 980.</p>
+
+<h2>Rating tracker</h2>
+<table>
+<thead>
+<tr>
+<th style="width:11%">Date</th>
+<th style="width:15%">Opponent</th>
+<th style="width:11%">Rating before</th>
+<th style="width:9%">Result</th>
+<th style="width:10%">Rating change</th>
+<th style="width:11%">Rating after</th>
+<th style="width:16%">Opening</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<div class="note"><strong>Remember:</strong> your rating is a mirror, not a verdict. Use it to see your trend, pick your best openings, and celebrate improvement &mdash; nothing else.</div>
+
+<p class="print-hint">Print portrait. Open in any browser, then File &rarr; Print. This sheet works offline.</p>
+<p class="credit">Fan-made chess printable &bull; Contains no commercial chess assets &bull; Credit Asdale Dynamics, LLC &bull; Companion guide: docs/rating-tracker-guide.md</p>
+</div>
+</body>
+</html>

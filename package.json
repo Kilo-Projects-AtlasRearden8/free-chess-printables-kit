@@ -1,0 +1,12 @@
+{
+  "name": "free-chess-printables-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Free printable chess kit for learners: opening references, tactic sheets, game log, and rating tracker. Markdown sources and printable HTML. Fan-made, no game assets. Credit Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": ["docs", "print", "test", "README.md", "LICENSE", "idea.md", "STATUS.md"]
+}

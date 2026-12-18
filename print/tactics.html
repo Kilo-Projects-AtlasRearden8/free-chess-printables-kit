@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chess Tactic Sheets — Printable Sheet</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #1a1a1a; --muted: #555; --line: #ccc; --accent: #6b4f2e; --paper: #fff; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, "Times New Roman", serif; color: var(--ink); margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; background: var(--paper); }
+  .page { width: 210mm; min-height: 297mm; padding: 18mm 16mm; margin: 0 auto; background: var(--paper); }
+  header { border-bottom: 2.5pt solid var(--accent); padding-bottom: 6pt; margin-bottom: 14pt; }
+  header h1 { font-size: 17pt; margin: 0 0 2pt 0; letter-spacing: 0.5px; }
+  header p.sub { font-size: 9pt; color: var(--muted); margin: 0; }
+  h2 { font-size: 11.5pt; margin: 13pt 0 5pt 0; color: var(--accent); border-bottom: 0.6pt solid var(--line); padding-bottom: 2pt; }
+  h3 { font-size: 10.5pt; margin: 9pt 0 3pt 0; color: var(--ink); }
+  p { margin: 0 0 7pt 0; text-align: justify; }
+  ul { margin: 2pt 0 8pt 0; padding-left: 16pt; }
+  li { margin-bottom: 3pt; text-align: justify; }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt 0; font-size: 9.5pt; }
+  th, td { border: 0.6pt solid var(--line); padding: 4pt 5pt; vertical-align: top; text-align: left; }
+  th { background: #f4efe6; color: var(--accent); font-size: 9pt; }
+  tr:nth-child(even) td { background: #faf8f5; }
+  .moves { font-family: "Courier New", Courier, monospace; font-size: 9pt; }
+  .motif { break-inside: avoid; page-break-inside: avoid; border: 0.6pt solid var(--line); padding: 7pt 9pt; margin-bottom: 8pt; background: #faf8f5; }
+  .motif h3 { margin-top: 0; border-bottom: 0.5pt solid var(--line); padding-bottom: 3pt; }
+  .motif .example { font-family: "Courier New", Courier, monospace; font-size: 9pt; background: #fff; padding: 3pt 6pt; border: 0.5pt solid var(--line); display: inline-block; }
+  .two-col { column-count: 2; column-gap: 18pt; }
+  .note { font-size: 8.5pt; color: var(--muted); background: #f4efe6; border-left: 2.5pt solid var(--accent); padding: 5pt 8pt; margin: 8pt 0; }
+  .credit { margin-top: 16pt; border-top: 0.6pt solid var(--line); padding-top: 6pt; font-size: 8pt; color: var(--muted); text-align: center; }
+  .print-hint { font-size: 8pt; color: var(--muted); text-align: center; margin-top: 4pt; }
+  @media print {
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { width: 100%; min-height: auto; padding: 14mm 12mm; margin: 0; box-shadow: none; }
+    header { border-bottom-color: var(--accent) !important; }
+  }
+  @screen {
+    .page { border: 0.6pt solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,0.08); max-width: 210mm; margin: 24px auto; background: #fffbf5; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<h1>Chess Tactic Sheets</h1>
+<p class="sub">Printable tactical reference &bull; Beginner-friendly &bull; Fan-made, no game assets &bull; Credit Asdale Dynamics, LLC</p>
+</header>
+
+<h2>Before every move, ask</h2>
+<ul class="two-col">
+<li>What checks do I have? What checks does my opponent have?</li>
+<li>What is defended, and by what?</li>
+<li>Are any pieces loose (undefended)?</li>
+<li>Are two enemy pieces on the same line?</li>
+<li>Can one of my pieces attack two of theirs?</li>
+<li>What did my opponent&rsquo;s last move change?</li>
+</ul>
+
+<h2>The fork</h2>
+<div class="motif avoid-break">
+<h3>Fork</h3>
+<p><strong>Idea:</strong> One piece attacks two enemy pieces at once. The opponent saves one; you win the other.</p>
+<p class="example">Ne5 forks Ke8 and Ra8 &mdash; Black moves the king, White wins the rook.</p>
+<p><strong>Best forking piece:</strong> the knight. <strong>Prime squares:</strong> f5, f4, e5, e4, d5, d4, c5, c4.</p>
+</div>
+
+<h2>The pin</h2>
+<div class="motif avoid-break">
+<h3>Pin</h3>
+<p><strong>Idea:</strong> Attack a piece that cannot move because a more valuable piece sits behind it.</p>
+<p class="example">Bishop on g5 pins the knight on f6 to the king on g8 &mdash; the knight cannot move.</p>
+<p><strong>Absolute pin:</strong> pinned to the king; cannot move at all. <strong>Relative pin:</strong> pinned to the queen; could move but loses material.</p>
+</div>
+
+<h2>The skewer</h2>
+<div class="motif avoid-break">
+<h3>Skewer</h3>
+<p><strong>Idea:</strong> Attack a valuable piece that must move, exposing a weaker piece behind it.</p>
+<p class="example">Re8+ checks the king on e8; the king moves and the rook behind it falls.</p>
+<p><strong>Delivered by:</strong> rooks, bishops, queens along ranks, files, diagonals.</p>
+</div>
+
+<h2>The discovered attack</h2>
+<div class="motif avoid-break">
+<h3>Discovered attack</h3>
+<p><strong>Idea:</strong> Move one piece out of the way, revealing an attack by a piece behind it.</p>
+<p class="example">A knight moves off the e-file, revealing a rook&rsquo;s attack on the king &mdash; discovered check.</p>
+<p><strong>Tip:</strong> Before moving any piece, ask what it was blocking.</p>
+</div>
+
+<h2>The deflection</h2>
+<div class="motif avoid-break">
+<h3>Deflection</h3>
+<p><strong>Idea:</strong> Force an enemy defender away from the square or piece it guards.</p>
+<p class="example">Rxe8+! If Black recaptures, the rook leaves e8 and the knight on e4 becomes undefended.</p>
+<p><strong>Often involves a sacrifice:</strong> you offer a piece the opponent cannot afford to take.</p>
+</div>
+
+<h2>The decoy</h2>
+<div class="motif avoid-break">
+<h3>Decoy</h3>
+<p><strong>Idea:</strong> Lure an enemy piece onto a bad square with a capture or check.</p>
+<p class="example">A &ldquo;free&rdquo; pawn on b5 tempts the bishop, which lands where a fork can trap it.</p>
+<p><strong>Tip:</strong> Before capturing an undefended piece, ask what square it lands on.</p>
+</div>
+
+<h2>Removal of the defender</h2>
+<div class="motif avoid-break">
+<h3>Removal of the defender</h3>
+<p><strong>Idea:</strong> Capture or deflect the piece defending a target, then win the target.</p>
+<p class="example">Bxf6 removes the knight defending e4; the pawn on e4 falls next move.</p>
+<p><strong>Before saying &ldquo;it is defended,&rdquo; ask who defends it &mdash; and whether you can take them first.</p>
+</div>
+
+<h2>Back-rank weaknesses</h2>
+<div class="motif avoid-break">
+<h3>Back-rank mate</h3>
+<p><strong>Idea:</strong> The king is trapped by its own pawns on the back rank; a rook or queen checks along the rank.</p>
+<p class="example">Re8# with the king on g8 behind pawns on f7, g7, h7.</p>
+<p><strong>Prevention:</strong> give your castled king an escape square (&hellip;h6 or &hellip;g6).</p>
+</div>
+
+<h2>Mating patterns to recognize</h2>
+<ul>
+<li><strong>Back-rank mate</strong> &mdash; king caged by its own pawns, rook/queen checks along the rank.</li>
+<li><strong>Smothered mate</strong> &mdash; knight checkmate where the king cannot move or capture.</li>
+<li><strong>Greek gift</strong> &mdash; bishop sacrifice on h7/h2 against a castled king.</li>
+<li><strong>Anastasia&rsquo;s mate</strong> &mdash; knight and rook trap a castled king at the side.</li>
+</ul>
+
+<h2>A tactical thinking routine</h2>
+<ol>
+<li>Scan for checks &mdash; yours and your opponent&rsquo;s.</li>
+<li>Count defenders of every piece you want to attack.</li>
+<li>Find loose pieces on both sides.</li>
+<li>Look for pieces on the same rank, file, or diagonal.</li>
+<li>Look for forks &mdash; one piece, two targets.</li>
+<li>Ask what your opponent&rsquo;s last move opened or broke.</li>
+</ol>
+
+<div class="note"><strong>Algebraic notation:</strong> files a&ndash;h, ranks 1&ndash;8. <span class="moves">Nf3</span> = knight to f3. <span class="moves">Bxc6</span> = bishop captures on c6. <span class="moves">O-O</span> = kingside castling. + = check, # = checkmate.</div>
+
+<p class="print-hint">Print portrait. Open in any browser, then File &rarr; Print. This sheet works offline.</p>
+<p class="credit">Fan-made chess printable &bull; Contains no commercial chess assets &bull; Credit Asdale Dynamics, LLC &bull; Companion guide: docs/tactics-guide.md</p>
+</div>
+</body>
+</html>
